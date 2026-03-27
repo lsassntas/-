@@ -1,0 +1,195 @@
+{
+  "channelId": null,
+  "giveaways": {
+    "9fd94522-0c03-42a4-a08c-c77a15ea068b": {
+      "id": "9fd94522-0c03-42a4-a08c-c77a15ea068b",
+      "createdAt": "2026-03-27T18:52:59.708Z",
+      "participants": [
+        {
+          "id": 6610312407,
+          "username": "hirosh1kk",
+          "first_name": "саша"
+        },
+        {
+          "id": 8209199728,
+          "username": "devdstg",
+          "first_name": "Python"
+        }
+      ],
+      "messageId": 3
+    },
+    "b4232fde-7132-412e-a4c4-0f5fa14d5b69": {
+      "id": "b4232fde-7132-412e-a4c4-0f5fa14d5b69",
+      "createdAt": "2026-03-27T19:10:15.952Z",
+      "participants": [
+        {
+          "id": 7385281854,
+          "username": "mashasamayakrasivayadevushkaa",
+          "first_name": "delmis"
+        },
+        {
+          "id": 7992741297,
+          "username": "gidrapolinka",
+          "first_name": "gidrapolika"
+        }
+      ],
+      "messageId": 729
+    },
+    "61197e1b-1a18-4326-bb87-39b0802bca34": {
+      "id": "61197e1b-1a18-4326-bb87-39b0802bca34",
+      "createdAt": "2026-03-27T19:12:15.852Z",
+      "participants": [
+        {
+          "id": 8209199728,
+          "username": "devdstg",
+          "first_name": "Python"
+        },
+        {
+          "id": 7992741297,
+          "username": "gidrapolinka",
+          "first_name": "gidrapolika"
+        },
+        {
+          "id": 6610312407,
+          "username": "hirosh1kk",
+          "first_name": "саша"
+        }
+      ],
+      "messageId": 7
+    },
+    "3267e312-dd49-4141-b774-9788dac2680a": {
+      "id": "3267e312-dd49-4141-b774-9788dac2680a",
+      "createdAt": "2026-03-27T19:23:17.945Z",
+      "participants": [
+        {
+          "id": 6610312407,
+          "username": "hirosh1kk",
+          "first_name": "саша"
+        },
+        {
+          "id": 8209199728,
+          "username": "devdstg",
+          "first_name": "Python"
+        }
+      ],
+      "messageId": 9
+    },
+    "4d30beb6-6796-4c87-bccb-a600f169fb6d": {
+      "id": "4d30beb6-6796-4c87-bccb-a600f169fb6d",
+      "createdAt": "2026-03-27T19:24:36.634Z",
+      "participants": [
+        {
+          "id": 6610312407,
+          "username": "hirosh1kk",
+          "first_name": "саша"
+        },
+        {
+          "id": 7992741297,
+          "username": "gidrapolinka",
+          "first_name": "gidrapolika"
+        },
+        {
+          "id": 8209199728,
+          "username": "devdstg",
+          "first_name": "Python"
+        }
+      ],
+      "messageId": 11
+    },
+    "e4a6a32d-1918-4e32-8827-47cf12a50fd5": {
+      "id": "e4a6a32d-1918-4e32-8827-47cf12a50fd5",
+      "createdAt": "2026-03-27T19:27:46.124Z",
+      "participants": [
+        {
+          "id": 8209199728,
+          "username": "devdstg",
+          "first_name": "Python"
+        },
+        {
+          "id": 7992741297,
+          "username": "gidrapolinka",
+          "first_name": "gidrapolika"
+        }
+      ],
+      "messageId": 13
+    },
+    "b9a18f07-7125-41ec-94de-200f08c3696d": {
+      "id": "b9a18f07-7125-41ec-94de-200f08c3696d",
+      "createdAt": "2026-03-27T19:30:25.966Z",
+      "participants": [
+        {
+          "id": 7992741297,
+          "username": "gidrapolinka",
+          "first_name": "gidrapolika"
+        },
+        {
+          "id": 6610312407,
+          "username": "hirosh1kk",
+          "first_name": "саша"
+        }
+      ],
+      "messageId": 15
+    },
+    "c76a1316-a98b-4fb0-ba58-baf11863058e": {
+      "id": "c76a1316-a98b-4fb0-ba58-baf11863058e",
+      "createdAt": "2026-03-27T19:32:47.777Z",
+      "participants": [
+        {
+          "id": 8209199728,
+          "username": "devdstg",
+          "first_name": "Python"
+        },
+        {
+          "id": 7992741297,
+          "username": "gidrapolinka",
+          "first_name": "gidrapolika"
+        }
+      ],
+      "messageId": 17
+    },
+    "344e28ec-73da-4f8c-8781-c8816a797ff3": {
+      "id": "344e28ec-73da-4f8c-8781-c8816a797ff3",
+      "createdAt": "2026-03-27T19:33:23.041Z",
+      "participants": [
+        {
+          "id": 8209199728,
+          "username": "devdstg",
+          "first_name": "Python"
+        },
+        {
+          "id": 6610312407,
+          "username": "hirosh1kk",
+          "first_name": "саша"
+        },
+        {
+          "id": 7992741297,
+          "username": "gidrapolinka",
+          "first_name": "gidrapolika"
+        }
+      ],
+      "messageId": 20
+    },
+    "91c9955e-d770-444e-8129-cd45db383f60": {
+      "id": "91c9955e-d770-444e-8129-cd45db383f60",
+      "createdAt": "2026-03-27T19:35:26.435Z",
+      "participants": [
+        {
+          "id": 7992741297,
+          "username": "gidrapolinka",
+          "first_name": "gidrapolika"
+        },
+        {
+          "id": 8209199728,
+          "username": "devdstg",
+          "first_name": "Python"
+        },
+        {
+          "id": 6610312407,
+          "username": "hirosh1kk",
+          "first_name": "саша"
+        }
+      ],
+      "messageId": 23
+    }
+  }
+}
